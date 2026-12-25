@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "TH01 Notes",
+    "slug": "th01-notes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.th01.notes"
+    }
+  }
+}
